@@ -23,3 +23,11 @@ Conference: {{ conference }}
 # What interests you in speaking at this conference?
 
 # Bio:
+
+After a degree in Economics, over the last 9 years Sebastien has
+lead teams and large technical software initiatives at high-growth
+startups in fintech, insurtech, and gaming, such as Revolut,
+Midnite and Typeform. He enjoys being thrown into the fire,
+debugging code, debugging people and debugging teams. In his spare
+time he creates logic puzzles on https://puzzle-break.com and
+writes https://s3bw.github.io/writes.
